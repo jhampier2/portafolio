@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio profesional de Jhampier Jhordch, Desarrollador Web">
+    <meta name="keywords" content="desarrollador web, diseñador gráfico, portafolio, proyectos">
+    <meta name="author" content="Jhampier Jhordch Ortiz Vento">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tudominio.com/">
+    <meta property="og:title" content="Jhampier Jhordch Ortiz Vento - Portafolio Profesional">
+    <meta property="og:description" content="Portafolio profesional de Jhampier Jhordch Ortiz Vento, Desarrollador Web">
+    <meta property="og:image" content="https://tudominio.com/images/preview.jpg">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://tudominio.com/">
+    <meta property="twitter:title" content="Jhampier Jhordch Ortiz Vento - Portafolio Profesional">
+    <meta property="twitter:description" content="Portafolio profesional de Jhampier Jhordch Ortiz Vento, Desarrollador Web">
+    <meta property="twitter:image" content="https://tudominio.com/images/preview.jpg">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="styles.css">
+    <title>Jhampier Jhordch | Desarrollador Web</title>
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">Jhampier Jhordch</a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#about" class="nav-link">Sobre Mí</a></li>
+                    <li><a href="#statistics" class="nav-link">Estadísticas</a></li>
+                    <li><a href="#projects" class="nav-link">Proyectos</a></li>
+                    <li><a href="#testimonials" class="nav-link">Testimonios</a></li>
+                    <li><a href="#blog" class="nav-link">Blog</a></li>
+                    <li><a href="#contact" class="nav-link">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="video-overlay"></div>
+        <video autoplay muted loop playsinline>
+            <source src="" type="video/mp4">
+            Tu navegador no soporta videos.
+        </video>
+        <div class="hero-content">
+            <h1 class="hero-title">Jhampier Jhordch Ortiz Vento</h1>
+            <p class="hero-subtitle">Desarrollador Web | Diseñador Backend</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="cta-button primary">Explorar Proyectos</a>
+                <a href="path/to/your/cv.pdf" class="cta-button secondary" download>
+                    <i class="fas fa-download"></i> Descargar CV
+                </a>
+            </div>
+            <div class="scroll-indicator">
+                <span>Scroll</span>
+                <div class="scroll-line"></div>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Sobre Mí -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">Sobre Mí</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="intro-text">Soy un desarrollador web y diseñador gráfico con 3 años de experiencia creando soluciones digitales innovadoras y atractivas.</p>
+                    
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h3>2020 - Actualidad</h3>
+                                <p>Desarrollador Front-end en Empresa Microsoft</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h3>2018 - 2020</h3>
+                                <p>Diseñador UI/UX en Studio Creativo</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h3>2016 - 2018</h3>
+                                <p>Freelance para diversos clientes</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skills-chart">
+                    <canvas id="skillsChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Estadísticas -->
+    <section id="statistics" class="section dark-section">
+        <div class="container">
+            <h2 class="section-title">Estadísticas</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3 class="stat-number" data-count="50">50</h3>
+                    <p class="stat-label">Proyectos Completados</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3 class="stat-number" data-count="5">3</h3>
+                    <p class="stat-label">Años de Experiencia</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-smile"></i>
+                    </div>
+                    <h3 class="stat-number" data-count="30">50</h3>
+                    <p class="stat-label">Clientes Satisfechos</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3 class="stat-number" data-count="12">50</h3>
+                    <p class="stat-label">Premios Obtenidos</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proyectos -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Proyectos Destacados</h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="imagen.jpg" alt="Proyecto 1">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#"><i class="fas fa-eye"></i></a>
+                                <a href="#"><i class="fas fa-link"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Tienda Completa</h3>
+                        <p>Descripción breve del proyecto y tecnologías utilizadas.</p>
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="imagen2.jpg" alt="Proyecto 2">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#"><i class="fas fa-eye"></i></a>
+                                <a href="#"><i class="fas fa-link"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Micro Place</h3>
+                        <p>Descripción breve del proyecto y tecnologías utilizadas.</p>
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Más proyectos -->
+            </div>
+            <div class="section-cta">
+                <a href="#" class="cta-button primary">Ver Todos los Proyectos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section id="testimonials" class="section dark-section">
+        <div class="container">
+            <h2 class="section-title">Testimonios</h2>
+            <div class="testimonial-carousel">
+                <div class="testimonial-slide">
+                    <div class="testimonial-content">
+                        <div class="testimonial-text">
+                            <p>"Excelente trabajo, superó nuestras expectativas! Jhampier Jhordch demostró profesionalismo y creatividad en cada etapa del proyecto."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="persona.jpg" alt="Cliente Satisfecho">
+                            <div class="author-info">
+                                <h4>María González</h4>
+                                <p>CEO, Empresa Microsoft</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-slide">
+                    <div class="testimonial-content">
+                        <div class="testimonial-text">
+                            <p>"Trabajar con Jhampier Jhordch fue una experiencia increíble. Entendió perfectamente nuestra visión y la llevó a cabo con excelencia."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="persona2.jpg" alt="Cliente Satisfecho">
+                            <div class="author-info">
+                                <h4>Carlos Rodríguez</h4>
+                                <p>Director de Marketing, ABC Corp</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Más testimonios -->
+            </div>
+            <div class="carousel-controls">
+                <button class="carousel-prev"><i class="fas fa-chevron-left"></i></button>
+                <button class="carousel-next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog -->
+    <!-- Blog -->
+    <section id="blog" class="section">
+    <div class="container">
+        <h2 class="section-title">Últimas Publicaciones</h2>
+        <div class="blog-grid">
+        
+        <!-- Artículo 1 -->
+        <article class="blog-card">
+            <div class="blog-image">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1374&auto=format&fit=crop" alt="Optimización web con Core Web Vitals">
+            <div class="blog-date">
+                <span>12</span>
+                <span>Ago 2023</span>
+            </div>
+            </div>
+            <div class="blog-content">
+            <h3><a href="#">Cómo mejoré un sitio web con Core Web Vitals</a></h3>
+            <p>Un caso real donde reduje el tiempo de carga de 6s a 1.5s, mejorando la experiencia y el SEO.</p>
+            <div class="blog-meta">
+                <span><i class="far fa-clock"></i> 6 min lectura</span>
+                <a href="#" class="read-more">Leer Más <i class="fas fa-arrow-right"></i></a>
+            </div>
+            </div>
+        </article>
+        
+        <!-- Artículo 2 -->
+        <article class="blog-card">
+            <div class="blog-image">
+            <img src="cssgrid.jpg" alt="Trucos de CSS Grid">
+            <div class="blog-date">
+                <span>03</span>
+                <span>Jul 2023</span>
+            </div>
+            </div>
+            <div class="blog-content">
+            <h3><a href="#">5 Trucos de CSS Grid que uso en proyectos reales</a></h3>
+            <p>Desde layouts responsivos hasta alineación avanzada: ejemplos prácticos para dominar CSS Grid.</p>
+            <div class="blog-meta">
+                <span><i class="far fa-clock"></i> 4 min lectura</span>
+                <a href="#" class="read-more">Leer Más <i class="fas fa-arrow-right"></i></a>
+            </div>
+            </div>
+        </article>
+        
+        <!-- Artículo 3 -->
+        <article class="blog-card">
+            <div class="blog-image">
+            <img src="https://images.unsplash.com/photo-1505685296765-3a2736de412f?q=80&w=1374&auto=format&fit=crop" alt="Accesibilidad web en proyectos modernos">
+            <div class="blog-date">
+                <span>21</span>
+                <span>Jun 2023</span>
+            </div>
+            </div>
+            <div class="blog-content">
+            <h3><a href="#">Accesibilidad web: pequeños cambios con gran impacto</a></h3>
+            <p>Buenas prácticas que aplico para que mis proyectos sean más inclusivos y fáciles de usar.</p>
+            <div class="blog-meta">
+                <span><i class="far fa-clock"></i> 5 min lectura</span>
+                <a href="#" class="read-more">Leer Más <i class="fas fa-arrow-right"></i></a>
+            </div>
+            </div>
+        </article>
+        
+        </div>
+        <div class="section-cta">
+        <a href="#" class="cta-button primary">Ver Todos los Artículos</a>
+        </div>
+    </div>
+    </section>
+
+
+    <!-- Contacto -->
+    <footer id="contact" class="section dark-section">
+        <div class="container">
+            <h2 class="section-title">Contacto</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>¡Hablemos!</h3>
+                    <p>¿Tienes un proyecto en mente? No dudes en contactarme.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>jhampierjhordchortiveneto@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+51 968351575</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Perú, Satipo</span>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-behance"></i></a>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Tu Nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Tu Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Asunto" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Tu Mensaje" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="cta-button primary">Enviar Mensaje</button>
+                </form>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Jhampier Jhordch. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
